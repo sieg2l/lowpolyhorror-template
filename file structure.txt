@@ -1,0 +1,68 @@
+lowpoly-horror-template/
+│
+├─ project.godot
+├─ icon.svg
+│
+├─ Main.tscn                     # ONLY root scene
+├─ Main.gd
+│
+├─ framework/                    # ENGINE (logic, never instanced)
+│  ├─ core/
+│  │  ├─ narrative_state.gd      # Autoload
+│  │  ├─ game_flow.gd            # Autoload
+│  │  ├─ day_manager.gd          # Autoload
+│  │  ├─ ending_manager.gd       # Autoload (later)
+│  │  └─ save_manager.gd         # Autoload (later)
+│  │
+│  ├─ contracts/
+│  │  ├─ day_contract.gd
+│  │  ├─ npc_contract.gd         # Optional
+│  │  └─ ending_contract.gd      # Optional
+│  │
+│  ├─ dialogue/
+│  │  ├─ dialogue_runner.gd
+│  │  └─ dialogue_types.gd
+│  │
+│  ├─ systems/
+│  │  ├─ tension_system.gd
+│  │  ├─ unreliable_world.gd
+│  │  └─ soft_fail.gd
+│  │
+│  └─ base_scenes/               # ABSTRACT SCENES (inherited only)
+│     ├─ BaseDay.tscn
+│     ├─ BaseDay.gd
+│     ├─ BaseNPC.tscn
+│     ├─ BaseNPC.gd
+│     ├─ BaseEnding.tscn
+│     └─ BaseEnding.gd
+│
+├─ game/                         # GAME CONTENT (changes per game)
+│  ├─ config/
+│  │  ├─ game_config.gd
+│  │  ├─ days.json
+│  │  └─ endings.json
+│  │
+│  ├─ days/
+│  │  ├─ day_1/
+│  │  │  ├─ day_1.tscn
+│  │  │  ├─ day_1.gd
+│  │  │  └─ dialogue.json
+│  │  │
+│  │  ├─ day_2/
+│  │  │  ├─ day_2.tscn
+│  │  │  └─ day_2.gd
+│  │  └─ ...
+│  │
+│  ├─ maps/
+│  ├─ npcs/
+│  ├─ endings/
+│  │  ├─ ending_a.tscn
+│  │  ├─ ending_b.tscn
+│  │  └─ ...
+│  │
+│  └─ ui/                        # Game-specific UI (optional)
+│
+└─ ui/                           # SHARED UI (optional)
+   ├─ title_screen.tscn
+   ├─ day_intro.tscn
+   └─ ending_screen.tscn

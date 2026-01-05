@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3 uid="uid://qbkmhce2exnp"]
+
+[ext_resource type="PackedScene" uid="uid://bo00naed44u3b" path="res://framework/base_scenes/BaseDay.tscn" id="1_k0jel"]
+[ext_resource type="Script" path="res://game/days/day_1/day_1.gd" id="1_ruec6"]
+
+[node name="BaseDay" instance=ExtResource("1_k0jel")]
+script = ExtResource("1_ruec6")

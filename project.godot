@@ -1,0 +1,49 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Low Poly Template"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+NarrativeState="*res://framework/core/narrative_state.gd"
+GameFlow="*res://framework/core/game_flow.gd"
+DayManager="*res://framework/core/day_manager.gd"
+
+[dotnet]
+
+project/assembly_name="Low Poly Template"
+
+[file_customization]
+
+folder_colors={
+"res://framework/": "red",
+"res://framework/base_scenes/": "orange",
+"res://framework/contracts/": "orange",
+"res://framework/core/": "orange",
+"res://framework/dialogue/": "orange",
+"res://framework/systems/": "orange",
+"res://game/": "red",
+"res://game/config/": "orange",
+"res://game/days/": "orange",
+"res://game/days/day_1/": "yellow",
+"res://game/endings/": "orange",
+"res://game/maps/": "orange",
+"res://game/npcs/": "orange"
+}
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

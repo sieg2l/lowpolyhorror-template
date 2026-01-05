@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://da0q1shuo207"]
+
+[ext_resource type="Script" path="res://Main.gd" id="1_7sa8k"]
+[ext_resource type="Script" path="res://framework/core/game_flow.gd" id="2_4a053"]
+[ext_resource type="Script" path="res://framework/core/day_manager.gd" id="3_s3f3k"]
+[ext_resource type="Script" path="res://framework/core/narrative_state.gd" id="4_expa6"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_7sa8k")
+
+[node name="Framework" type="Node" parent="."]
+
+[node name="GameFlow" type="Node" parent="Framework"]
+script = ExtResource("2_4a053")
+
+[node name="DayManager" type="Node" parent="Framework"]
+script = ExtResource("3_s3f3k")
+
+[node name="NarrativeState" type="Node" parent="Framework"]
+script = ExtResource("4_expa6")
+
+[node name="Systems" type="Node" parent="Framework"]
+
+[node name="GameRoot" type="Node" parent="."]
+
+[node name="CurrentDay" type="Node" parent="GameRoot"]
+
+[node name="Day_1" type="Node" parent="GameRoot/CurrentDay"]
+
+[node name="Map" type="Node" parent="GameRoot/CurrentDay/Day_1"]
+
+[node name="NPCs" type="Node" parent="GameRoot/CurrentDay/Day_1"]
+
+[node name="Triggers" type="Node" parent="GameRoot/CurrentDay/Day_1"]
+
+[node name="Props" type="Node" parent="GameRoot/CurrentDay/Day_1"]

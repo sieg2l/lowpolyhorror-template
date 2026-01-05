@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bo00naed44u3b"]
+
+[ext_resource type="Script" path="res://framework/base_scenes/BaseDay.gd" id="1_qkmu3"]
+
+[node name="BaseDay" type="Node"]
+script = ExtResource("1_qkmu3")

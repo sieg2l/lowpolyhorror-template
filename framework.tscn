@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b88xernhe1tyw"]
+
+[node name="template" type="Node"]
+
+[node name="game" type="Node" parent="."]
+
+[node name="days" type="Node" parent="game"]
+
+[node name="day_1" type="Node" parent="game/days"]
